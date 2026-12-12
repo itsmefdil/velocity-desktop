@@ -1,3 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="19.30" height="18.25" viewBox="2.20 2.75 19.30 18.25" fill="none" stroke="white" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Velocity OS Symbols: arrow.uturn.backward, system-mono v3's arrow-uturn-left (outline); art/symbols/system-mono-v3, tools/symbols/mono.py -->
-  <g transform="translate(-0.99 -0.45) scale(1.07)" stroke-width="1.73"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="19.3" height="18.25" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewBox="2.2 2.75 19.3 18.25"><g stroke-width="1.73"><path d="M9 14L4 9l5-5" transform="translate(-0.99 -0.45) scale(1.07)"/><path d="M4 9h11a5 5 0 0 1 0 10h-3" transform="translate(-0.99 -0.45) scale(1.07)"/></g></svg>
